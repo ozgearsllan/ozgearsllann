@@ -1,4 +1,4 @@
-# Hey 👋 I'm Arslan
+# Hey 👋 I'm Özge
 
 💻 Passionate Developer  
 🤖 Interested in AI, Automation & Smart Systems  
